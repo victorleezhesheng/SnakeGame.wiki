@@ -1,7 +1,11 @@
 **Minutes of the Meeting**
+
 Date/Location: 24/09/2020, Online
+
 Attendees: @victorlee162, @jonathanlee405, @xlwschn 
+
 Start Time: 10:00 am
+
 End Time: 11:30 am
 
 Decisions
