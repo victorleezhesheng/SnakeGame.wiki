@@ -11,3 +11,15 @@ As a team, have a meeting using the specified process, to make decisions and all
 
 ***
 # Welcome to Snake Game
+
+_Table of Contents_:
+
+### 1. [Pass Task 4.2: Project Meeting](PassTask4.2-Project-Meeting)
+### 2. [Overview of the gameplay](Overview-of-the-gameplay)
+### 3. [Game screens and flow](Game-screens-and-flow)
+
+### 4. [User Interface](User-Interface)
+
+### 5. [Gameplay](Gameplay)
+
+### 6. [Assests](Assets)
