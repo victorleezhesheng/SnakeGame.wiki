@@ -15,3 +15,4 @@
 
 
 # Evander Lewis Chin
+* The character position height limit should be 1 space instead of 2 spaces
