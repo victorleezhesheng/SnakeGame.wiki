@@ -14,4 +14,4 @@ As a team, have a meeting using the specified process, to make decisions and all
 
 _Table of Contents_:
 
-### 1. [Pass Task 4.2: Project Meeting](Pass-Task4.2:Project-Meeting)
+### 1. [Pass Task 4.2: Project Meeting](Pass-Task4.2: Project-Meeting)
