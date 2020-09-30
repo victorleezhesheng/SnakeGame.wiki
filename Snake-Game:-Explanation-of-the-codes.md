@@ -118,3 +118,32 @@ if (Console.KeyAvailable)
 Line 78-105th (Evander Lewis Chin)
 =========
 
+```c#
+                // find the current position in the console grid & erase the character there if don't want to see the trail
+                Console.SetCursorPosition(x, y);
+                if (trail == false)
+                    Console.Write(' ');
+
+                // calculate the new position
+                // note x set to 0 because we use the whole width, but y set to 1 because we use top row for instructions
+                x += dx;
+                if (x > consoleWidthLimit)
+                    x = 0;
+                if (x < 0)
+                    x = consoleWidthLimit;
+
+                y += dy;
+                if (y > consoleHeightLimit)
+                    y = 2; // 2 due to top spaces used for directions
+                if (y < 2)
+                    y = consoleHeightLimit;
+
+                // write the character in the new position
+                Console.SetCursorPosition(x, y);
+                Console.Write(ch);
+
+                // pause to allow eyeballs to keep up
+                System.Threading.Thread.Sleep(delayInMillisecs);
+```
+
+Line 78 to 103 shows the codes for the character’s position. From line 78 to line 82, the character’s trail will be erased from the console grid. The statement `Console.SetCursorPosition(x, y)` in line 80 will detect the current position of the trail to be erased. The if statement where the trail will be erased by using `Console.Write(' ')` if trail Boolean equals to false. From line 86 to line 96, the program will calculate the new position of the character based on the width and height limit of the console. Statements `x += dx` and `y += dy` are used before their respective if statement. The if statement will determine the value x and y which is the coordinate position of the character. Line 99 and line 100 statements will basically draw the character based on the position of the character. Line 103 statement will pause the character movement for an amount of time based on the value of `delayInMillisecs`.
