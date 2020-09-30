@@ -17,7 +17,7 @@ Basically, for lines 31st to 77th, are the settings of the gameplay screen, snak
 A Boolean as **trail** _(local variable)_ is set as false to whether to keep trails.
 
 * ### Line 34th to 77th
-``` 
+``` c#
 do 
             {
                 ConsoleColor cc = Console.ForegroundColor;
@@ -64,7 +64,7 @@ do
 > Starting from line 34th to 77th is a combination of five nested **_IF statement_** inside a _**DO WHILE Loop**_ and a nest of _**Switch Case statement**_ inside an _**IF statement**_ within the same **_DO WHILE Loop_**.
 
 * ### Line 36th to 43rd
-```
+```c#
 ConsoleColor cc = Console.ForegroundColor;
 Console.ForegroundColor = ConsoleColor.Black;
 Console.SetCursorPosition(0, 0);
@@ -76,7 +76,7 @@ Console.ForegroundColor = cc;
 > The game will set cursor color as the color of the foreground with the code `ConsoleColor cc = Console.ForegroundColor;` and then set the cursor color in Black with the code `Console.ForegroundColor = ConsoleColor.Black;`  as default. Next, the position of the cursor is fixed with the position of (0, 0) which is the top left corner of the game, and “_Arrows move up/down/right/left. Press ‘ESC’ quit._” printed out as the Game Instruction. Then, the cursor will restore its position with the code `Console.SetCursor Position(x,y);` and save then restore it with the current color.
 
 * ### Line 44th to 75th
-```
+```c#
 if (Console.KeyAvailable)
                 {
                     // get key and use it to set options
