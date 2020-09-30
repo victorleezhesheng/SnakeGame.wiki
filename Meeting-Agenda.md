@@ -1,37 +1,31 @@
-**Meeting Agenda**
+**Minutes of the Meeting**
+Date/Location: 24/09/2020, Online
+Attendees: @victorlee162, @jonathanlee405, @xlwschn 
+Start Time: 10:00 am
+End Time: 11:30 am
 
-<p>Date/Location: 23/09/2020, Online<p>
+Decisions
+=========
+* Invite all the members to the Trello Board
+* Explanation of the source code, Snake Game will explain by each team member.
+* The attachment below will be updated by each team member for the code explanation before proceeding to GitHub's wiki.
 
-Information Updates/Reminders
-================
+Actions
+=======
+@victorlee162:
 
-* The next two weeks are going to be about planning,
-completing, fixing, and improving the codes.
-* Everyone should be able to use git, GitHub wiki’s, and Trello. Ask
-for help if that is a problem.
-* We will be using toggl.com to keep track of time.
+- will be inviting all the team members to the Trello Board (Due: 24/09/2020).
+- will be creating a new word file for storing and the explanation of source code.  (Due: 25/09/2020).
+- will responsible for the code explanation between lines 31-77th. (Due: 27/09/2020).
 
-Decisions Needed
-================
+@jonathanlee405:
 
-* None (only general items requiring Actions this week)
+- will responsible for the code explanation between lines 9-30th. (Due: 27/09/2020)
 
-General Items
-=============
+@xlwschn:
 
-* Need a Trello board created for this project and team. Actions and
-other details will be posted there. Columns used need to be decided.
-Someone needs to create and invite other team members.
-* Need a Toggl team project to track the time the team uses to
-complete the work. Someone needs to create and invite team members
-(using email addresses). We need to decide what activities to track.
-* Need a GitHub repo for this project where the existing code
-the base can be added.
-* Team members will need to clone the repo to get a copy of the
-codebase
-* Need GitHub wiki pages to document project details.
-* Need to find and list functional issues. Put on the wiki.
-* Is the program complete? If not put it on the wiki
-* Go through the codes and explain how it works (eg. logical flow,
-the data structure used, etc …)on your report.
-* Assign tasks to team members
+- will responsible for the code explanation between lines 78-103th. (Due: 27/09/2020)
+
+
+
+
