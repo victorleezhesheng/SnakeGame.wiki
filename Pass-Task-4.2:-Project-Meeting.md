@@ -1,4 +1,3 @@
-# **Pass Task 4.2: Project Meeting**
 ## **Overview**
 Meetings are a necessary and useful process that we can use in software development.
 However, it is easy to waste time when the meeting is not focused on a clear purpose. In this
