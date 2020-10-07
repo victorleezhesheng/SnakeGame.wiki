@@ -15,3 +15,5 @@ _Table of Contents_:
 ### 1. [Meeting Agenda](https://github.com/victorleezhesheng/SnakeGame/wiki/Meeting-Agenda-(Pass-Task-5.1))
 ### 2. [Minutes of the meeting (MOM)](https://github.com/victorleezhesheng/SnakeGame/wiki/Minutes-of-the-meeting-(MOM)-(Pass-Task-5.1))
 ### 3. [Gantt chart]()
+### 4. [Snake Game: Explaination of the codes](https://github.com/victorleezhesheng/SnakeGame/wiki/Snake-Game:-Explanation-of-the-codes-(Pass-Task-5.1))
+
