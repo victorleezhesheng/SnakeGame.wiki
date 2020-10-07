@@ -12,6 +12,6 @@ As a team, have a meeting using the specified process, to make decisions and all
 
 _Table of Contents_:
 
-### 1. [Meeting Agenda](https://github.com/victorleezhesheng/SnakeGame/wiki/Meeting-Agenda-(Pass-Task-4.2))
-### 2. [Minutes of the meeting (MOM)](https://github.com/victorleezhesheng/SnakeGame/wiki/Minutes-of-the-meeting-(MOM)-(Pass-Task-4.2))
+### 1. [Meeting Agenda](https://github.com/victorleezhesheng/SnakeGame/wiki/Meeting-Agenda-(Pass-Task-5.1))
+### 2. [Minutes of the meeting (MOM)](https://github.com/victorleezhesheng/SnakeGame/wiki/Minutes-of-the-meeting-(MOM)-(Pass-Task-5.1))
 ### 3. [Gantt chart]()
