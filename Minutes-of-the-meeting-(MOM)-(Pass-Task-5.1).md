@@ -1,6 +1,6 @@
 **Minutes of the Meeting**
 
-Date/Location: 03/10/2020, Online
+Date/Location: 03-October-2020, Online
 
 Attendees: @victorlee162, @jonathanlee405, @xlwschn 
 
